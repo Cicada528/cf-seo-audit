@@ -4,6 +4,8 @@
 
 **English**: A zero-dependency CLI that audits whether a site can be indexed by search engines.
 
+![screenshot](docs/screenshot.png)
+
 ## 为什么需要它
 
 网站建好却搜不到，通常不是“没提交 sitemap”这么简单。真正常见的原因是：
